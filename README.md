@@ -1,1 +1,4 @@
-https://github.com/user-attachments/assets/08d4f4e5-9f75-4002-976c-3c1ac9478556
+
+<p align="center">
+<img width="256" height="154" alt="Singing_machine" src="https://github.com/user-attachments/assets/47cc6b43-a8b7-49e3-bcfb-928870f15029" />
+</p>
